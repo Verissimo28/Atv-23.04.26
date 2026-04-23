@@ -1,0 +1,26 @@
+def bubble(lista):
+    n = len(lista)
+    trocou = True
+    
+    while trocou:
+        trocou = False
+        
+        for i in range(n - 1):
+            if lista[i] > lista[i + 1]:
+                aux = lista[i]
+                lista[i] = lista[i + 1]
+                lista[i + 1] = aux
+                trocou = True
+                
+    return lista
+
+nums = [64, 34, 25, 12, 22, 11, 90]
+
+print("Antes:")
+print(nums)
+print("-" * 30)
+
+res = bubble(nums)
+
+print("Depois:")
+print(res)
